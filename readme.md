@@ -1,5 +1,7 @@
 # 🚀 Project Completed: Highly Available Web Application using Auto Scaling & Load Balancer
 
+I'm excited to share my Cloud & DevOps project where I designed and deployed a highly available web application architecture on AWS using Auto Scaling Group and Application Load Balancer.
+
 ## Project Overview
 
 In this project, I built a highly available and scalable web application infrastructure on AWS. The architecture uses a custom VPC, public subnets across multiple Availability Zones, an Application Load Balancer (ALB), and an Auto Scaling Group (ASG) to ensure high availability and automatic scaling during traffic spikes.
@@ -40,9 +42,8 @@ AWS EC2 | VPC | Auto Scaling Group | Application Load Balancer | CloudWatch | Ro
 - Application Load Balancer
 - Auto Scaling Group
 - CloudWatch Monitoring
-
 ### VPC Configuration
- ![](images/image1.png)
+![alt text](images/image1.png)
 
 ### Public Subnets
 ![alt text](images/image2.png)
@@ -58,9 +59,6 @@ AWS EC2 | VPC | Auto Scaling Group | Application Load Balancer | CloudWatch | Ro
 
 ### Target Group Health Check
 ![alt text](images/TGimage.png)
-
-### Security Group
-![alt text](images/security_group.png)
 
 ### Application Running
 ![alt text](images/lastimg.png)
