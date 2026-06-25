@@ -61,7 +61,7 @@ AWS EC2 | VPC | Auto Scaling Group | Application Load Balancer | CloudWatch | Ro
 ![alt text](images/TGimage.png)
 
 ### Application Running
-![alt text](images/lastimg.png)
+![](images/lastimg.png)
 
 ## Project Outcome
 
